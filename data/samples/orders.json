@@ -1,0 +1,9 @@
+{
+  "_id": 75012, "restaurantId": 41, "customerId": 205, "courierId": 63,
+  "placedAt": "2026-12-15T12:30:00Z", "status": "preparing",
+  "address": "12 Turan Avenue, Astana", "feeKzt": 600, "totalKzt": 5850,
+  "lines": [
+    {"itemId": 7, "name": "Beef lagman", "priceKzt": 2400, "qty": 2},
+    {"itemId": 8, "name": "Black tea", "priceKzt": 450, "qty": 1}
+  ]
+}

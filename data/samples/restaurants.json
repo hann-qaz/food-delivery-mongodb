@@ -1,0 +1,7 @@
+{
+  "_id": 41, "name": "Saryarka Kitchen", "district": "Yesil",
+  "menu": [
+    {"id": 7, "name": "Beef lagman", "priceKzt": 2400, "available": true},
+    {"id": 8, "name": "Black tea", "priceKzt": 450, "available": true}
+  ]
+}
